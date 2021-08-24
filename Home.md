@@ -22,6 +22,10 @@ En el preámbulo del script se definen los siguientes comandos:
 * `\good` imprimen el icono circular con una palomilla con el tamaño adecuado para que sea insertado en la parte izquierda.
 * `` imprime el icono que uso para escribir algún premio o distinción.
 * El ambiente `\begin{studies}...\end{studies}` abre el listado con el encabezado de estudios y el comando `\study{information}` añade el icono de libro e imprime la información del argumento.
-* `\acknowledgment` imprime el icono que uso para escribir algún premio o distinción.
-* `\acknowledgment` imprime el icono que uso para escribir algún premio o distinción.
-
+* El ambiente `\begin{experience}...\end{experience}` abre el listado con el encabezado de experiencia y el comando `\jobs{information}` añade el icono de portafolios e imprime la información del argumento.
+* El ambiente `\begin{projects}...\end{projects}` abre el listado con el encabezado de proyectos y el comando `\project{information}` añade el icono de proyecto e imprime la información del argumento.
+* El ambiente `\begin{knowledges}...\end{knowledges}` abre el listado con el encabezado de conocimientos y el comando `\knowlendge{information}` añade el icono del cerebro e imprime la información del argumento.
+* El ambiente `\begin{interest}...\end{interest}` abre el listado con el encabezado de intereses y el comando `\insterest{information}` añade el icono de la palomilla encerrada e imprime la información del argumento.
+* Adicionalmente al igual que el comando `\study{arg}` están predefinidos los comandos `\pythonimg,\excelimg,\datacampcourse` que añaden la imagen de la que se menciona y admiten un argumento que acompaña al icono. Yo los uso para enlistar mis certificaciones en el ambiente de `studies`.
+* Finalmente, si queda suficiente espacio en la parte derecha. Podemos quitar nuestro nombre de la parte izquierda y usar el comando `\nameheader{nombres}{apellidos}` que imprime en grande nuestros nombres y apellidos como un encabezado del documento. El tamaño de este encabezado se puede editar en modificando el comando `\fontsize{28}{28}` en la definición de `\nameheader`
+ 
