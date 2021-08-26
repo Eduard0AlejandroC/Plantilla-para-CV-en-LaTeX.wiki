@@ -29,3 +29,8 @@ En el preámbulo del script se definen los siguientes comandos:
 * Adicionalmente al igual que el comando `\study{arg}` están predefinidos los comandos `\pythonimg,\excelimg,\datacampcourse` que añaden la imagen de la que se menciona y admiten un argumento que acompaña al icono. Yo los uso para enlistar mis certificaciones en el ambiente de `studies`.
 * Finalmente, si queda suficiente espacio en la parte derecha. Podemos quitar nuestro nombre de la parte izquierda y usar el comando `\nameheader{nombres}{apellidos}` que imprime en grande nuestros nombres y apellidos como un encabezado del documento. El tamaño de este encabezado se puede editar en modificando el comando `\fontsize{28}{28}` en la definición de `\nameheader`
  
+Si se quiere agregar un nuevo tipo de viñeta con imagen como la de python, excel o datacamp, se puede copiar la definición de cualquiera de estos y ser modificada, por ejemplo, para agregar una viñeta de SQL hay que poner la imagen (de preferencia de 10x10 cm) y definir el nuevo comando
+`\providecommand{\sqlimg}[1]{
+	\vspace{0.1cm}	
+	\begin{tabular}{m{0.9cm} m{10.5cm}}\includegraphics[width=0.9cm]{sql.png}&#1\end{tabular}
+}`
