@@ -34,3 +34,6 @@ Si se quiere agregar un nuevo tipo de viñeta con imagen como la de python, exce
 	\vspace{0.1cm}	
 	\begin{tabular}{m{0.9cm} m{10.5cm}}\includegraphics[width=0.9cm]{sql.png}&#1\end{tabular}
 }`
+
+Al final nuestro CV se vería como sigue
+
